@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Links & Images Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <header>
+    <img src="images/logo.png" alt="Your site logo" width="150" height="150" />
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Links & Images Demo</h1>
+    <p>This page demonstrates relative and absolute links, plus images with alt text.</p>
+
+    <h2>Absolute vs Relative Links</h2>
+    <ul>
+      <li>Absolute (external): 
+        <a href="https://www.theodinproject.com" target="_blank" rel="noopener noreferrer">
+          The Odin Project
+        </a>
+      </li>
+      <li>Relative (internal): <a href="about.html">About page</a></li>
+    </ul>
+
+    <h2>Remote Image</h2>
+    <img src="https://picsum.photos/800/500" alt="Random scenic placeholder" />
+
+    <h2>Local Image</h2>
+    <figure>
+      <img src="images/lighthouse.jpg" alt="Coastal lighthouse at sunset" width="800" />
+      <figcaption>A local image referenced with a relative path.</figcaption>
+    </figure>
+
+    <h2>Path Practice</h2>
+    <ul>
+      <li><a href="./about.html">About (./about.html)</a></li>
+      <li><a href="../">This will go up a directory (breaks if you’re at project root)</a></li>
+      <li><a href="images/lighthouse.jpg" download>Download local image</a></li>
+    </ul>
+    <!-- ./ starts from the current folder; ../ goes up one folder -->
+  </main>
+
+  <footer>
+    <small>&copy; 2025 Andrason Taknan</small>
+  </footer>
+</body>
+</html>
